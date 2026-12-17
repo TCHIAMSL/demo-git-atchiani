@@ -24,3 +24,18 @@ Etape 8
 * 0add621 Journal du socle
 * 58752e3 Ajout du README
 * 980243d Ajout du README
+To https://github.com/TCHIAMSL/demo-git-atchiani.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/TCHIAMSL/demo-git-atchiani.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+16/12/2026 12:04:35,63 
+To https://github.com/TCHIAMSL/demo-git-atchiani.git
+ + 7574312...8819ff1 main -> main (forced update)
+warning: in the working copy of 'journal.md', LF will be replaced by CRLF the next time Git touches it
+error: unable to unlink old 'journal.md': Invalid argument
+fatal: could not reset --hard
+Created autostash: f0a336c
+Everything up-to-date
