@@ -39,3 +39,30 @@ error: unable to unlink old 'journal.md': Invalid argument
 fatal: could not reset --hard
 Created autostash: f0a336c
 Everything up-to-date
+To https://github.com/TCHIAMSL/demo-git-atchiani.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/TCHIAMSL/demo-git-atchiani.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+Etape 13, essai 2 17/12/2026 13:56:07,57 
+To https://github.com/TCHIAMSL/demo-git-atchiani.git
+ ! [rejected]        main -> main (stale info)
+error: failed to push some refs to 'https://github.com/TCHIAMSL/demo-git-atchiani.git'
+fatal: It seems that there is already a rebase-merge directory, and
+I wonder if you are in the middle of another rebase.  If that is the
+case, please try
+	git rebase (--continue | --abort | --skip)
+If that is not the case, please
+	rm -fr ".git/rebase-merge"
+and run me again.  I am stopping in case you still have something
+valuable there.
+
+To https://github.com/TCHIAMSL/demo-git-atchiani.git
+ ! [rejected]        main -> main (non-fast-forward)
+error: failed to push some refs to 'https://github.com/TCHIAMSL/demo-git-atchiani.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. If you want to integrate the remote changes,
+hint: use 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
