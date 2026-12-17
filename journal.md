@@ -66,3 +66,12 @@ hint: Updates were rejected because the tip of your current branch is behind
 hint: its remote counterpart. If you want to integrate the remote changes,
 hint: use 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+Etape 15 : rebase rejoue apres coup sur une branche temporaire 
+warning: skipped previously applied commit 72346ac
+hint: use --reapply-cherry-picks to include skipped commits
+hint: Disable this message with "git config set advice.skippedCherryPicks false"
+Rebasing (1/1)
+Successfully rebased and updated refs/heads/rejeu.
+Reponse du push : 787f764..26119ab main -> main 
+https://github.com/TCHIAMSL/demo-git-atchiani/commit/62cabce
+https://github.com/TCHIAMSL/demo-git-atchiani/issues/1
